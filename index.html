@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dartkamp</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dart</h1>
+      <p>First to 3 legs wins the set</p>
+    </header>
+
+    <main>
+      <section class="player" id="player-0">
+        <h2>
+          <input
+            class="name"
+            data-player="0"
+            value="Steffen"
+            maxlength="10"
+            aria-label="Navn på spiller 1"
+          />
+        </h2>
+        <div>
+          <p class="label">Legs</p>
+          <p class="legs">0</p>
+          <div class="bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <p class="sets"><span class="label">Sets</span><strong>0</strong></p>
+        <button type="button" class="win" data-player="0">Leg won</button>
+      </section>
+
+      <section class="player" id="player-1">
+        <h2>
+          <input
+            class="name"
+            data-player="1"
+            value="Emilie"
+            maxlength="10"
+            aria-label="Navn på spiller 2"
+          />
+        </h2>
+        <div>
+          <p class="label">Legs</p>
+          <p class="legs">0</p>
+          <div class="bars" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <p class="sets"><span class="label">Sets</span><strong>0</strong></p>
+        <button type="button" class="win" data-player="1">Leg won</button>
+      </section>
+    </main>
+
+    <footer>
+      <p id="message" aria-live="polite"></p>
+      <div>
+        <button type="button" id="undo">Undo</button>
+        <button type="button" id="reset">New match</button>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
